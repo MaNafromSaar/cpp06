@@ -1,0 +1,11 @@
+# Subject files
+subject.txt
+en.subject.pdf
+
+# Object files
+*.o
+
+# Executables
+ex00/scalar_converter
+ex01/serializer
+ex02/identify
