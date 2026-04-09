@@ -1,0 +1,7 @@
+*.o
+subject.txt
+en.subject_cpp07.pdf
+main.cpp:Zone.Identifier
+ex00/whatever
+ex01/iter
+ex02/array
