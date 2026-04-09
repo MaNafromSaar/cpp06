@@ -1,5 +1,5 @@
 NAME = convert
-SRC = main.cpp scalar_converter.cpp
+SRC = main.cpp ScalarConverter.cpp
 OBJ = $(SRC:.cpp=.o)
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98

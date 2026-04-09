@@ -1,5 +1,5 @@
 NAME = serializer
-SRC = main.cpp serializer.cpp
+SRC = main.cpp Serializer.cpp
 OBJ = $(SRC:.cpp=.o)
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
